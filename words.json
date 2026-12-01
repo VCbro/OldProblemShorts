@@ -1,0 +1,1113 @@
+{
+ "meta": {
+  "duration": 43.15,
+  "fps": 30,
+  "frames": 1295
+ },
+ "words": [
+  {
+   "s": 0,
+   "i": 0,
+   "w": "Making",
+   "start": 0.0,
+   "end": 0.28,
+   "heard": true
+  },
+  {
+   "s": 0,
+   "i": 1,
+   "w": "toast",
+   "start": 0.28,
+   "end": 0.56,
+   "heard": true
+  },
+  {
+   "s": 0,
+   "i": 2,
+   "w": "once",
+   "start": 0.56,
+   "end": 0.82,
+   "heard": true
+  },
+  {
+   "s": 0,
+   "i": 3,
+   "w": "meant",
+   "start": 0.82,
+   "end": 1.04,
+   "heard": true
+  },
+  {
+   "s": 0,
+   "i": 4,
+   "w": "standing",
+   "start": 1.04,
+   "end": 1.4,
+   "heard": true
+  },
+  {
+   "s": 0,
+   "i": 5,
+   "w": "guard,",
+   "start": 1.4,
+   "end": 1.8,
+   "heard": true
+  },
+  {
+   "s": 0,
+   "i": 6,
+   "w": "or",
+   "start": 1.8,
+   "end": 2.08,
+   "heard": true
+  },
+  {
+   "s": 0,
+   "i": 7,
+   "w": "it",
+   "start": 2.08,
+   "end": 2.2,
+   "heard": true
+  },
+  {
+   "s": 0,
+   "i": 8,
+   "w": "burned.",
+   "start": 2.2,
+   "end": 2.48,
+   "heard": true
+  },
+  {
+   "s": 1,
+   "i": 0,
+   "w": "Early",
+   "start": 3.12,
+   "end": 3.38,
+   "heard": true
+  },
+  {
+   "s": 1,
+   "i": 1,
+   "w": "electric",
+   "start": 3.38,
+   "end": 3.88,
+   "heard": true
+  },
+  {
+   "s": 1,
+   "i": 2,
+   "w": "toasters",
+   "start": 3.88,
+   "end": 4.4,
+   "heard": true
+  },
+  {
+   "s": 1,
+   "i": 3,
+   "w": "heated",
+   "start": 4.4,
+   "end": 4.72,
+   "heard": true
+  },
+  {
+   "s": 1,
+   "i": 4,
+   "w": "the",
+   "start": 4.72,
+   "end": 4.94,
+   "heard": true
+  },
+  {
+   "s": 1,
+   "i": 5,
+   "w": "bread",
+   "start": 4.94,
+   "end": 5.14,
+   "heard": true
+  },
+  {
+   "s": 1,
+   "i": 6,
+   "w": "on",
+   "start": 5.14,
+   "end": 5.3,
+   "heard": true
+  },
+  {
+   "s": 1,
+   "i": 7,
+   "w": "one",
+   "start": 5.3,
+   "end": 5.5,
+   "heard": true
+  },
+  {
+   "s": 1,
+   "i": 8,
+   "w": "side",
+   "start": 5.5,
+   "end": 5.78,
+   "heard": true
+  },
+  {
+   "s": 1,
+   "i": 9,
+   "w": "at",
+   "start": 5.78,
+   "end": 5.94,
+   "heard": true
+  },
+  {
+   "s": 1,
+   "i": 10,
+   "w": "a",
+   "start": 5.94,
+   "end": 6.06,
+   "heard": true
+  },
+  {
+   "s": 1,
+   "i": 11,
+   "w": "time.",
+   "start": 6.06,
+   "end": 6.4,
+   "heard": true
+  },
+  {
+   "s": 2,
+   "i": 0,
+   "w": "You",
+   "start": 6.95,
+   "end": 7.09,
+   "heard": true
+  },
+  {
+   "s": 2,
+   "i": 1,
+   "w": "flipped",
+   "start": 7.09,
+   "end": 7.33,
+   "heard": true
+  },
+  {
+   "s": 2,
+   "i": 2,
+   "w": "each",
+   "start": 7.33,
+   "end": 7.51,
+   "heard": true
+  },
+  {
+   "s": 2,
+   "i": 3,
+   "w": "slice",
+   "start": 7.51,
+   "end": 7.77,
+   "heard": true
+  },
+  {
+   "s": 2,
+   "i": 4,
+   "w": "by",
+   "start": 7.77,
+   "end": 8.05,
+   "heard": true
+  },
+  {
+   "s": 2,
+   "i": 5,
+   "w": "hand",
+   "start": 8.05,
+   "end": 8.41,
+   "heard": true
+  },
+  {
+   "s": 2,
+   "i": 6,
+   "w": "and",
+   "start": 8.41,
+   "end": 8.63,
+   "heard": true
+  },
+  {
+   "s": 2,
+   "i": 7,
+   "w": "kept",
+   "start": 8.63,
+   "end": 8.81,
+   "heard": true
+  },
+  {
+   "s": 2,
+   "i": 8,
+   "w": "watching",
+   "start": 8.81,
+   "end": 9.23,
+   "heard": true
+  },
+  {
+   "s": 2,
+   "i": 9,
+   "w": "it.",
+   "start": 9.23,
+   "end": 9.51,
+   "heard": true
+  },
+  {
+   "s": 3,
+   "i": 0,
+   "w": "But",
+   "start": 9.94,
+   "end": 10.04,
+   "heard": true
+  },
+  {
+   "s": 3,
+   "i": 1,
+   "w": "look",
+   "start": 10.04,
+   "end": 10.2,
+   "heard": true
+  },
+  {
+   "s": 3,
+   "i": 2,
+   "w": "away",
+   "start": 10.2,
+   "end": 10.44,
+   "heard": true
+  },
+  {
+   "s": 3,
+   "i": 3,
+   "w": "for",
+   "start": 10.44,
+   "end": 10.66,
+   "heard": true
+  },
+  {
+   "s": 3,
+   "i": 4,
+   "w": "a",
+   "start": 10.66,
+   "end": 10.78,
+   "heard": true
+  },
+  {
+   "s": 3,
+   "i": 5,
+   "w": "minute,",
+   "start": 10.78,
+   "end": 10.9,
+   "heard": true
+  },
+  {
+   "s": 3,
+   "i": 6,
+   "w": "and",
+   "start": 10.9,
+   "end": 11.2,
+   "heard": true
+  },
+  {
+   "s": 3,
+   "i": 7,
+   "w": "the",
+   "start": 11.2,
+   "end": 11.3,
+   "heard": true
+  },
+  {
+   "s": 3,
+   "i": 8,
+   "w": "toast",
+   "start": 11.3,
+   "end": 11.54,
+   "heard": true
+  },
+  {
+   "s": 3,
+   "i": 9,
+   "w": "turned",
+   "start": 11.54,
+   "end": 11.86,
+   "heard": true
+  },
+  {
+   "s": 3,
+   "i": 10,
+   "w": "black.",
+   "start": 11.86,
+   "end": 12.26,
+   "heard": true
+  },
+  {
+   "s": 4,
+   "i": 0,
+   "w": "So",
+   "start": 12.86,
+   "end": 13.02,
+   "heard": true
+  },
+  {
+   "s": 4,
+   "i": 1,
+   "w": "Charles",
+   "start": 13.02,
+   "end": 13.34,
+   "heard": true
+  },
+  {
+   "s": 4,
+   "i": 2,
+   "w": "Strite",
+   "start": 13.34,
+   "end": 13.7,
+   "heard": true
+  },
+  {
+   "s": 4,
+   "i": 3,
+   "w": "built",
+   "start": 13.7,
+   "end": 13.9,
+   "heard": true
+  },
+  {
+   "s": 4,
+   "i": 4,
+   "w": "a",
+   "start": 13.9,
+   "end": 14.06,
+   "heard": true
+  },
+  {
+   "s": 4,
+   "i": 5,
+   "w": "toaster",
+   "start": 14.06,
+   "end": 14.46,
+   "heard": true
+  },
+  {
+   "s": 4,
+   "i": 6,
+   "w": "with",
+   "start": 14.46,
+   "end": 14.66,
+   "heard": true
+  },
+  {
+   "s": 4,
+   "i": 7,
+   "w": "a",
+   "start": 14.66,
+   "end": 14.82,
+   "heard": true
+  },
+  {
+   "s": 4,
+   "i": 8,
+   "w": "timer",
+   "start": 14.82,
+   "end": 15.12,
+   "heard": true
+  },
+  {
+   "s": 4,
+   "i": 9,
+   "w": "that",
+   "start": 15.12,
+   "end": 15.36,
+   "heard": true
+  },
+  {
+   "s": 4,
+   "i": 10,
+   "w": "cut",
+   "start": 15.36,
+   "end": 15.56,
+   "heard": true
+  },
+  {
+   "s": 4,
+   "i": 11,
+   "w": "the",
+   "start": 15.56,
+   "end": 15.72,
+   "heard": true
+  },
+  {
+   "s": 4,
+   "i": 12,
+   "w": "heat.",
+   "start": 15.72,
+   "end": 15.96,
+   "heard": true
+  },
+  {
+   "s": 5,
+   "i": 0,
+   "w": "But",
+   "start": 16.54,
+   "end": 16.64,
+   "heard": true
+  },
+  {
+   "s": 5,
+   "i": 1,
+   "w": "the",
+   "start": 16.64,
+   "end": 16.76,
+   "heard": true
+  },
+  {
+   "s": 5,
+   "i": 2,
+   "w": "bread",
+   "start": 16.76,
+   "end": 16.96,
+   "heard": true
+  },
+  {
+   "s": 5,
+   "i": 3,
+   "w": "still",
+   "start": 16.96,
+   "end": 17.28,
+   "heard": true
+  },
+  {
+   "s": 5,
+   "i": 4,
+   "w": "had",
+   "start": 17.28,
+   "end": 17.5,
+   "heard": true
+  },
+  {
+   "s": 5,
+   "i": 5,
+   "w": "to",
+   "start": 17.5,
+   "end": 17.62,
+   "heard": true
+  },
+  {
+   "s": 5,
+   "i": 6,
+   "w": "be",
+   "start": 17.62,
+   "end": 17.72,
+   "heard": true
+  },
+  {
+   "s": 5,
+   "i": 7,
+   "w": "turned",
+   "start": 17.72,
+   "end": 17.96,
+   "heard": true
+  },
+  {
+   "s": 5,
+   "i": 8,
+   "w": "by",
+   "start": 17.96,
+   "end": 18.18,
+   "heard": true
+  },
+  {
+   "s": 5,
+   "i": 9,
+   "w": "hand.",
+   "start": 18.18,
+   "end": 18.5,
+   "heard": true
+  },
+  {
+   "s": 6,
+   "i": 0,
+   "w": "So",
+   "start": 19.11,
+   "end": 19.25,
+   "heard": true
+  },
+  {
+   "s": 6,
+   "i": 1,
+   "w": "his",
+   "start": 19.25,
+   "end": 19.39,
+   "heard": true
+  },
+  {
+   "s": 6,
+   "i": 2,
+   "w": "toaster",
+   "start": 19.39,
+   "end": 19.79,
+   "heard": true
+  },
+  {
+   "s": 6,
+   "i": 3,
+   "w": "heated",
+   "start": 19.79,
+   "end": 20.07,
+   "heard": true
+  },
+  {
+   "s": 6,
+   "i": 4,
+   "w": "both",
+   "start": 20.07,
+   "end": 20.37,
+   "heard": true
+  },
+  {
+   "s": 6,
+   "i": 5,
+   "w": "sides",
+   "start": 20.37,
+   "end": 20.71,
+   "heard": true
+  },
+  {
+   "s": 6,
+   "i": 6,
+   "w": "at",
+   "start": 20.71,
+   "end": 20.89,
+   "heard": true
+  },
+  {
+   "s": 6,
+   "i": 7,
+   "w": "once.",
+   "start": 20.89,
+   "end": 21.23,
+   "heard": true
+  },
+  {
+   "s": 7,
+   "i": 0,
+   "w": "But",
+   "start": 21.83,
+   "end": 21.93,
+   "heard": true
+  },
+  {
+   "s": 7,
+   "i": 1,
+   "w": "at",
+   "start": 21.93,
+   "end": 22.03,
+   "heard": true
+  },
+  {
+   "s": 7,
+   "i": 2,
+   "w": "first,",
+   "start": 22.03,
+   "end": 22.39,
+   "heard": true
+  },
+  {
+   "s": 7,
+   "i": 3,
+   "w": "he",
+   "start": 22.51,
+   "end": 22.63,
+   "heard": true
+  },
+  {
+   "s": 7,
+   "i": 4,
+   "w": "sold",
+   "start": 22.63,
+   "end": 22.85,
+   "heard": true
+  },
+  {
+   "s": 7,
+   "i": 5,
+   "w": "his",
+   "start": 22.85,
+   "end": 23.07,
+   "heard": true
+  },
+  {
+   "s": 7,
+   "i": 6,
+   "w": "toasters",
+   "start": 23.07,
+   "end": 23.51,
+   "heard": true
+  },
+  {
+   "s": 7,
+   "i": 7,
+   "w": "only",
+   "start": 23.51,
+   "end": 23.89,
+   "heard": true
+  },
+  {
+   "s": 7,
+   "i": 8,
+   "w": "to",
+   "start": 23.89,
+   "end": 24.15,
+   "heard": true
+  },
+  {
+   "s": 7,
+   "i": 9,
+   "w": "restaurants.",
+   "start": 24.15,
+   "end": 24.63,
+   "heard": true
+  },
+  {
+   "s": 8,
+   "i": 0,
+   "w": "Finally,",
+   "start": 25.33,
+   "end": 25.67,
+   "heard": true
+  },
+  {
+   "s": 8,
+   "i": 1,
+   "w": "in",
+   "start": 25.93,
+   "end": 25.98,
+   "heard": true
+  },
+  {
+   "s": 8,
+   "i": 2,
+   "w": "1926,",
+   "start": 25.97,
+   "end": 26.77,
+   "heard": true
+  },
+  {
+   "s": 8,
+   "i": 3,
+   "w": "a",
+   "start": 27.15,
+   "end": 27.21,
+   "heard": true
+  },
+  {
+   "s": 8,
+   "i": 4,
+   "w": "smaller",
+   "start": 27.21,
+   "end": 27.61,
+   "heard": true
+  },
+  {
+   "s": 8,
+   "i": 5,
+   "w": "pop-up",
+   "start": 27.61,
+   "end": 28.01,
+   "heard": true
+  },
+  {
+   "s": 8,
+   "i": 6,
+   "w": "model",
+   "start": 28.01,
+   "end": 28.33,
+   "heard": true
+  },
+  {
+   "s": 8,
+   "i": 7,
+   "w": "went",
+   "start": 28.33,
+   "end": 28.55,
+   "heard": true
+  },
+  {
+   "s": 8,
+   "i": 8,
+   "w": "on",
+   "start": 28.55,
+   "end": 28.71,
+   "heard": true
+  },
+  {
+   "s": 8,
+   "i": 9,
+   "w": "sale",
+   "start": 28.71,
+   "end": 28.95,
+   "heard": true
+  },
+  {
+   "s": 8,
+   "i": 10,
+   "w": "for",
+   "start": 28.95,
+   "end": 29.21,
+   "heard": true
+  },
+  {
+   "s": 8,
+   "i": 11,
+   "w": "homes.",
+   "start": 29.21,
+   "end": 29.49,
+   "heard": true
+  },
+  {
+   "s": 9,
+   "i": 0,
+   "w": "Pressing",
+   "start": 30.19,
+   "end": 30.55,
+   "heard": true
+  },
+  {
+   "s": 9,
+   "i": 1,
+   "w": "the",
+   "start": 30.55,
+   "end": 30.63,
+   "heard": true
+  },
+  {
+   "s": 9,
+   "i": 2,
+   "w": "lever",
+   "start": 30.63,
+   "end": 30.83,
+   "heard": true
+  },
+  {
+   "s": 9,
+   "i": 3,
+   "w": "lowers",
+   "start": 30.83,
+   "end": 31.19,
+   "heard": true
+  },
+  {
+   "s": 9,
+   "i": 4,
+   "w": "the",
+   "start": 31.19,
+   "end": 31.39,
+   "heard": true
+  },
+  {
+   "s": 9,
+   "i": 5,
+   "w": "bread",
+   "start": 31.39,
+   "end": 31.61,
+   "heard": true
+  },
+  {
+   "s": 9,
+   "i": 6,
+   "w": "and",
+   "start": 31.61,
+   "end": 31.81,
+   "heard": true
+  },
+  {
+   "s": 9,
+   "i": 7,
+   "w": "turns",
+   "start": 31.81,
+   "end": 32.07,
+   "heard": true
+  },
+  {
+   "s": 9,
+   "i": 8,
+   "w": "on",
+   "start": 32.07,
+   "end": 32.29,
+   "heard": true
+  },
+  {
+   "s": 9,
+   "i": 9,
+   "w": "the",
+   "start": 32.29,
+   "end": 32.39,
+   "heard": true
+  },
+  {
+   "s": 9,
+   "i": 10,
+   "w": "heat.",
+   "start": 32.39,
+   "end": 32.63,
+   "heard": true
+  },
+  {
+   "s": 10,
+   "i": 0,
+   "w": "When",
+   "start": 33.23,
+   "end": 33.35,
+   "heard": true
+  },
+  {
+   "s": 10,
+   "i": 1,
+   "w": "the",
+   "start": 33.35,
+   "end": 33.45,
+   "heard": true
+  },
+  {
+   "s": 10,
+   "i": 2,
+   "w": "time",
+   "start": 33.45,
+   "end": 33.67,
+   "heard": true
+  },
+  {
+   "s": 10,
+   "i": 3,
+   "w": "is",
+   "start": 33.67,
+   "end": 33.83,
+   "heard": true
+  },
+  {
+   "s": 10,
+   "i": 4,
+   "w": "up,",
+   "start": 33.83,
+   "end": 34.05,
+   "heard": true
+  },
+  {
+   "s": 10,
+   "i": 5,
+   "w": "the",
+   "start": 34.05,
+   "end": 34.23,
+   "heard": true
+  },
+  {
+   "s": 10,
+   "i": 6,
+   "w": "heat",
+   "start": 34.23,
+   "end": 34.43,
+   "heard": true
+  },
+  {
+   "s": 10,
+   "i": 7,
+   "w": "cuts",
+   "start": 34.43,
+   "end": 34.71,
+   "heard": true
+  },
+  {
+   "s": 10,
+   "i": 8,
+   "w": "off",
+   "start": 34.71,
+   "end": 34.97,
+   "heard": true
+  },
+  {
+   "s": 10,
+   "i": 9,
+   "w": "and",
+   "start": 34.97,
+   "end": 35.11,
+   "heard": true
+  },
+  {
+   "s": 10,
+   "i": 10,
+   "w": "the",
+   "start": 35.11,
+   "end": 35.21,
+   "heard": true
+  },
+  {
+   "s": 10,
+   "i": 11,
+   "w": "toast",
+   "start": 35.21,
+   "end": 35.47,
+   "heard": true
+  },
+  {
+   "s": 10,
+   "i": 12,
+   "w": "pops",
+   "start": 35.47,
+   "end": 35.77,
+   "heard": true
+  },
+  {
+   "s": 10,
+   "i": 13,
+   "w": "up.",
+   "start": 35.77,
+   "end": 36.11,
+   "heard": true
+  },
+  {
+   "s": 11,
+   "i": 0,
+   "w": "That",
+   "start": 36.66,
+   "end": 36.8,
+   "heard": true
+  },
+  {
+   "s": 11,
+   "i": 1,
+   "w": "is",
+   "start": 36.8,
+   "end": 36.94,
+   "heard": true
+  },
+  {
+   "s": 11,
+   "i": 2,
+   "w": "the",
+   "start": 36.94,
+   "end": 37.1,
+   "heard": true
+  },
+  {
+   "s": 11,
+   "i": 3,
+   "w": "pop-up",
+   "start": 37.1,
+   "end": 37.44,
+   "heard": true
+  },
+  {
+   "s": 11,
+   "i": 4,
+   "w": "toaster.",
+   "start": 37.44,
+   "end": 37.92,
+   "heard": true
+  },
+  {
+   "s": 12,
+   "i": 0,
+   "w": "Today,",
+   "start": 38.59,
+   "end": 38.89,
+   "heard": true
+  },
+  {
+   "s": 12,
+   "i": 1,
+   "w": "your",
+   "start": 39.09,
+   "end": 39.19,
+   "heard": true
+  },
+  {
+   "s": 12,
+   "i": 2,
+   "w": "toaster",
+   "start": 39.19,
+   "end": 39.53,
+   "heard": true
+  },
+  {
+   "s": 12,
+   "i": 3,
+   "w": "still",
+   "start": 39.53,
+   "end": 39.79,
+   "heard": true
+  },
+  {
+   "s": 12,
+   "i": 4,
+   "w": "shuts",
+   "start": 39.79,
+   "end": 40.07,
+   "heard": true
+  },
+  {
+   "s": 12,
+   "i": 5,
+   "w": "off",
+   "start": 40.07,
+   "end": 40.35,
+   "heard": true
+  },
+  {
+   "s": 12,
+   "i": 6,
+   "w": "and",
+   "start": 40.35,
+   "end": 40.57,
+   "heard": true
+  },
+  {
+   "s": 12,
+   "i": 7,
+   "w": "pops",
+   "start": 40.57,
+   "end": 40.79,
+   "heard": true
+  },
+  {
+   "s": 12,
+   "i": 8,
+   "w": "the",
+   "start": 40.79,
+   "end": 40.99,
+   "heard": true
+  },
+  {
+   "s": 12,
+   "i": 9,
+   "w": "toast",
+   "start": 40.99,
+   "end": 41.19,
+   "heard": true
+  },
+  {
+   "s": 12,
+   "i": 10,
+   "w": "up",
+   "start": 41.19,
+   "end": 41.43,
+   "heard": true
+  },
+  {
+   "s": 12,
+   "i": 11,
+   "w": "by",
+   "start": 41.43,
+   "end": 41.59,
+   "heard": true
+  },
+  {
+   "s": 12,
+   "i": 12,
+   "w": "itself.",
+   "start": 41.59,
+   "end": 41.95,
+   "heard": true
+  }
+ ]
+}

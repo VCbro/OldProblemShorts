@@ -1,0 +1,8 @@
+.venv/
+node_modules/
+models/
+frames/
+stills/
+audio/takes/
+__pycache__/
+.env

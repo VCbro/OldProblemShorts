@@ -1,0 +1,284 @@
+{
+ "title": "Why Old Toasters Burned Your Toast",
+ "slug": "why_old_toasters_burned_your_toast",
+ "plaque": "@oldtonew",
+ "sentences": [
+  {
+   "text": "Making toast once meant standing guard, or it burned.",
+   "object": "Open-rack toaster, wires glowing. From frame 1 the slice is browning and smoking; it is black by 2 s.",
+   "actions": [
+    {
+     "at": "@0",
+     "do": "burnOpen"
+    }
+   ]
+  },
+  {
+   "text": "Early electric toasters heated the bread on one side at a time.",
+   "object": "Fresh slice on the cut. Wires pulse orange on 'heated'; the slice's inner face browns on 'side'.",
+   "actions": [
+    {
+     "at": "@0",
+     "do": "freshBread"
+    },
+    {
+     "at": "heated",
+     "do": "wirePulse"
+    }
+   ]
+  },
+  {
+   "text": "You flipped each slice by hand and kept watching it.",
+   "object": "A wooden peg 'hand' swings in, drops the front rack on 'flipped' and turns the slice round; rack closes on 'hand'.",
+   "actions": [
+    {
+     "at": "flipped",
+     "do": "flip1"
+    }
+   ]
+  },
+  {
+   "text": "But look away for a minute, and the toast turned black.",
+   "object": "Peg slides away on 'away'; the slice darkens, smoke rises, wires pulse red on 'black'.",
+   "actions": [
+    {
+     "at": "away",
+     "do": "pegAway"
+    },
+    {
+     "at": "black",
+     "do": "burn2"
+    }
+   ]
+  },
+  {
+   "text": "So Charles Strite built a toaster with a timer that cut the heat.",
+   "object": "Fresh slice on the cut. A brass-rimmed timer drops onto a red tower at the right end of the base on 'timer' with a bounce; the needle sweeps to zero and the wires go dark on 'cut'.",
+   "actions": [
+    {
+     "at": "@0",
+     "do": "freshBread"
+    },
+    {
+     "at": "timer",
+     "do": "timerIn"
+    },
+    {
+     "at": "cut",
+     "do": "heatOff"
+    }
+   ]
+  },
+  {
+   "text": "But the bread still had to be turned by hand.",
+   "object": "Heat back on. The peg returns on 'turned' and flips the rack again; the rack pulses red on 'hand'.",
+   "actions": [
+    {
+     "at": "@0",
+     "do": "heatOn"
+    },
+    {
+     "at": "turned",
+     "do": "flip2"
+    },
+    {
+     "at": "hand",
+     "do": "rackRed"
+    }
+   ]
+  },
+  {
+   "text": "So his toaster heated both sides at once.",
+   "object": "Peg leaves. Two outer heating panels slide in, one outside each slice, on 'both', with a bounce; all wires glow on 'once'.",
+   "actions": [
+    {
+     "at": "@0",
+     "do": "pegAway"
+    },
+    {
+     "at": "both",
+     "do": "panelsIn"
+    }
+   ]
+  },
+  {
+   "text": "But at first, he sold his toasters only to restaurants.",
+   "object": "A second pair of racks and slices slides in at each end on 'toasters' (a bulky four-slice unit); the extensions pulse red on 'restaurants'.",
+   "actions": [
+    {
+     "at": "toasters",
+     "do": "fourIn"
+    },
+    {
+     "at": "restaurants",
+     "do": "fourRed"
+    }
+   ]
+  },
+  {
+   "text": "Finally, in 1926, a smaller pop-up model went on sale for homes.",
+   "spoken": "Finally, in nineteen twenty-six, a smaller pop-up model went on sale for homes.",
+   "object": "The extensions slide away on 'smaller'; the red shell with two slots drops over the rack on 'pop-up' with a bounce; the timer dial lands on its front.",
+   "actions": [
+    {
+     "at": "smaller",
+     "do": "fourOut"
+    },
+    {
+     "at": "pop-up",
+     "do": "shellIn"
+    }
+   ]
+  },
+  {
+   "text": "Pressing the lever lowers the bread and turns on the heat.",
+   "object": "Lever and exposed coil spring slide onto the right side on 'Pressing'; the lever presses down and the bread sinks on 'lowers'; the slots glow on 'heat'.",
+   "actions": [
+    {
+     "at": "@0",
+     "do": "leverIn"
+    },
+    {
+     "at": "lowers",
+     "do": "leverDown"
+    },
+    {
+     "at": "heat",
+     "do": "slotGlow"
+    }
+   ]
+  },
+  {
+   "text": "When the time is up, the heat cuts off and the toast pops up.",
+   "object": "Dial needle sweeps to zero on 'time'; the glow dies on 'cuts'; the toast jumps up with a bounce and the lever springs up on 'pops'.",
+   "actions": [
+    {
+     "at": "time",
+     "do": "dialRun"
+    },
+    {
+     "at": "cuts",
+     "do": "slotOff"
+    },
+    {
+     "at": "pops",
+     "do": "popUp"
+    }
+   ]
+  },
+  {
+   "text": "That is the pop-up toaster.",
+   "object": "Finished toaster, toast up, a wisp of steam.",
+   "actions": []
+  },
+  {
+   "text": "Today, your toaster still shuts off and pops the toast up by itself.",
+   "object": "The lever drops on 'Today', glow on; glow off on 'shuts', toast pops on 'pops'. In the 1.2 s after 'itself' the shell, lever, timer and panels lift away and the open-rack toaster of frame 1 is back.",
+   "actions": [
+    {
+     "at": "@0",
+     "do": "leverDown2"
+    },
+    {
+     "at": "shuts",
+     "do": "slotOff2"
+    },
+    {
+     "at": "pops",
+     "do": "popUp2"
+    },
+    {
+     "at": "@end",
+     "do": "loopBack"
+    }
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "sentences": [
+    0
+   ],
+   "shot": "medium",
+   "move": "push-in",
+   "focus": "bread",
+   "note": "burning open-rack toaster"
+  },
+  {
+   "sentences": [
+    1
+   ],
+   "shot": "close",
+   "move": "drift-up",
+   "focus": "element",
+   "note": "glowing wires and slice"
+  },
+  {
+   "sentences": [
+    2,
+    3
+   ],
+   "shot": "medium",
+   "move": "drift-left",
+   "focus": "bread",
+   "note": "peg flips the slice, then the toast burns"
+  },
+  {
+   "sentences": [
+    4
+   ],
+   "shot": "close",
+   "move": "push-in",
+   "focus": "timer",
+   "note": "timer drops in, wires go dark"
+  },
+  {
+   "sentences": [
+    5,
+    6
+   ],
+   "shot": "medium",
+   "move": "drift-right",
+   "focus": "element",
+   "note": "flip again, outer panels slide in"
+  },
+  {
+   "sentences": [
+    7
+   ],
+   "shot": "close",
+   "move": "pull-out",
+   "focus": "extension",
+   "note": "four-slice restaurant extensions"
+  },
+  {
+   "sentences": [
+    8
+   ],
+   "shot": "medium",
+   "move": "push-in",
+   "focus": "slots",
+   "note": "shell drops over the rack"
+  },
+  {
+   "sentences": [
+    9,
+    10
+   ],
+   "shot": "close",
+   "move": "drift-left",
+   "focus": "lever",
+   "note": "lever and spring, bread sinks, toast pops"
+  },
+  {
+   "sentences": [
+    11,
+    12
+   ],
+   "shot": "medium",
+   "move": "drift",
+   "focus": "slots",
+   "note": "finished toaster, then loop back"
+  }
+ ]
+}
