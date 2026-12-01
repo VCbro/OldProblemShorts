@@ -194,24 +194,38 @@ def main():
         txt = " ".join(w["w"] for w in ws)
         if len(txt) <= 22:
             return [txt]
+        best = None
         for k in range(1, len(ws)):
             l1 = " ".join(w["w"] for w in ws[:k]); l2 = " ".join(w["w"] for w in ws[k:])
             if len(l1) <= 22 and len(l2) <= 22:
-                return [l1, l2]
-        return None
+                m = max(len(l1), len(l2))
+                if best is None or m < best[0]:
+                    best = (m, [l1, l2])
+        return best[1] if best else None
 
-    def flush():
-        if cur:
-            chunks.append({"start": cur[0]["start"], "lines": lines_of(cur), "text": " ".join(w["w"] for w in cur)})
-            cur.clear()
-
+    # phrases end at , : . ; then each phrase is split into near-equal chunks of <= 4 words
+    phrases, cur = [], []
     for w in words:
-        if cur and (len(cur) == 4 or w["s"] != cur[-1]["s"] or lines_of(cur + [w]) is None):
-            flush()
+        if cur and w["s"] != cur[-1]["s"]:
+            phrases.append(cur); cur = []
         cur.append(w)
         if re.search(r"[,:.;!?]$", w["w"]):
-            flush()
-    flush()
+            phrases.append(cur); cur = []
+    if cur:
+        phrases.append(cur)
+    chunks = []
+    for ph in phrases:
+        k = -(-len(ph) // 4)
+        while True:
+            sizes = [len(ph) // k + (1 if j < len(ph) % k else 0) for j in range(k)]
+            parts, o = [], 0
+            for n in sizes:
+                parts.append(ph[o:o + n]); o += n
+            if all(lines_of(p) for p in parts):
+                break
+            k += 1
+        for p in parts:
+            chunks.append({"start": p[0]["start"], "lines": lines_of(p), "text": " ".join(w["w"] for w in p)})
     meta = {"duration": round(end, 3), "fps": 30, "frames": int(round(end * 30))}
     (ROOT / "words.json").write_text(json.dumps({"meta": meta, "words": words}, indent=1))
     (ROOT / "chunks.json").write_text(json.dumps({"meta": meta, "chunks": chunks}, indent=1))

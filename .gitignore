@@ -6,3 +6,6 @@ stills/
 audio/takes/
 __pycache__/
 .env
+checks/
+render.log
+browsers/
